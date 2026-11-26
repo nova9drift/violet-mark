@@ -1,2 +1,5 @@
 # violet-mark
-Lightweight PHP utilities and helpers (violet-mark)
+
+Lightweight `PHP` utilities maintained by @nova9drift.
+
+- Focus: Crafting developer productivity tools and terminal interfaces.
